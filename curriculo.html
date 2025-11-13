@@ -2,24 +2,61 @@
 <html lang="en-US">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- optional: <meta http-equiv="X-UA-Compatible" content="IE=edge"> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Currículo - Hueslei Miranda</title>
     <meta name="description" content="Currículo de Hueslei Miranda, estagiário dev fullstack.">
     <link rel="icon" href="favicon.png" type="image/png">
     <link rel="stylesheet" href="my-css-file.css" />
     <script src="my-js-file.js" defer></script>
+    <style>
+      * {
+        font-family: Montserrat, sans-serif;
+        color:#0c555c;
+      }
+      body {
+        margin: 20px;
+        line-height: 1.6;
+      }
+      header {
+        font-size: 4em;
+        font-weight: bold;
+        margin-bottom: 10px;
+        text-align: center;
+      }
+      h1 {
+        text-align:center;
+      }
+      nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;        /* makes children lay out in a row */
+        gap: 15px;            /* spacing between items */
+        align-items: center;  /* vertical centering of items */
+        justify-content: center; /* change to flex-start / flex-end / space-between as needed */
+      }
+      nav ul li {
+        display: block;
+      }
+      h2 {
+        margin-bottom: 2px;
+      }
+      h2:first-letter { 
+        text-transform: capitalize;
+      } 
+      </style>
   </head>
   <body>
-  <header> Hueslei de Miranda Moura </header> </strong>
+  <header> Hueslei de Miranda Moura </header>
   <nav>
     <ul>
       <li> <a href="index.html"> Home </a> </li>
       <li> <a href="sobre.html"> Sobre  </a> </li>
-      <li> <a href="projetos.html"> Projetos </a> </li>
+      <li> <a href=#projetos> Projetos </a> </li>
       <li> <a href="contato.html"> Contato </a> </li>
     </ul>
-  <h2> Estagiário Dev Fullstack </h2>
+  </nav>
+  <h1> Estagiário Dev Fullstack </h1>
     <p> Estudante de T.I., com foco em desenvolvimento web e de software; com aspirações de aprimorar conhecimentos por meio da prática
   profissional de estágio. Possuo facilidade com ferramentas tecnológicas, aprendizado rápido e
   disposição para aprender novos métodos através de tentativa e erro. Sendo minha segunda
@@ -63,6 +100,8 @@ estética e hierarquia visual. </p>
     <ul>  
         <li>Tecnólogo em Análise e Desenvolvimento de Sistemas - <abbr title="Serviço Nacional de Aprendizagem Comercial"> SENAC </abbr>. Conclusão prevista: <time datetime="2027"> 2027 </time></li>
         <li>Bacharelado em Arquitetura e Urbanismo - <abbr title="Universidade Federal do Ceará"> UFC </abbr>. Conclusão: <time datetime="2023"> 2023 </time>. </li>
-
-  </body>
+  
+      <hr>
+      <h2 id="projetos"> projetos <h2>
+    </body>
 </html>
